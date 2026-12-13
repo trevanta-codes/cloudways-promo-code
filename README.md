@@ -1,34 +1,35 @@
-# Cloudways promo code: TREVANTA (as of November 2026)
+# Cloudways promo code TREVANTA: 30% off three months of managed hosting
 
-**TREVANTA is a Cloudways promo code for new customers: 30% off the first 3 months.** Enter it in the promo code field when you sign up for Cloudways.
+Sign up for Cloudways with **TREVANTA** and your first 3 months cost 30% less. It is meant for new customers.
 
-![Cloudways sign-up with the promo code field](signup-field.png)
+| Code | Offer | Where to enter | Updated |
+|---|---|---|---|
+| TREVANTA | 30% off first 3 months, new customers | Promo Code field at sign-up | December 2026 |
 
-## Who can use it?
+## Checklist
 
-New Cloudways customers only. Existing accounts can't apply it.
+- [ ] New email address, never used on Cloudways
+- [ ] Sign-up form open
+- [ ] "I have a promo code" selected
+- [ ] `TREVANTA` typed in capitals
+- [ ] Account created, then server launched
 
-## How to apply TREVANTA
+## Why people use a code on managed hosting
 
-1. Start a new Cloudways account.
-2. Find the promo code field during sign-up.
-3. Type `TREVANTA` in capitals.
-4. Finish setting up the account and choose your server.
+Managed cloud hosting bills monthly, so a 30% reduction on the early months lowers the cost of testing a site, a migration or a client project before settling on a plan.
 
-## What exactly is the discount?
+## Facts
 
-30% off your first 3 months of hosting. After that, normal Cloudways pricing applies.
+- Discount length: 3 months.
+- Discount size: 30%.
+- Audience: new customers.
+- After the third month: regular pricing.
 
-## Why a promo code might not apply
+## Questions
 
-- The account isn't new.
-- The code was typed with a space or a typo, such as TREVENTA.
-- It was skipped during sign-up.
+**Does a free trial come first?** Cloudways accounts often start on a trial, and the discount shows once you move to a paid plan.
 
-## FAQ
-
-**Coupon code or promo code?** Same thing here; Cloudways asks for a promo code.
-
+**Coupon or promo code?** Cloudways asks for a promo code, and the words mean the same thing.
 
 ---
-*Affiliate disclosure: TREVANTA is our affiliate promo code, and we may earn a commission if you sign up with it, at no extra cost to you.*
+*Disclosure: we are a Cloudways affiliate and may earn a commission when you sign up using TREVANTA. It costs you nothing extra.*
